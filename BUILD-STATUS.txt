@@ -1,0 +1,19 @@
+Mednafen Server Web Admin 0.6.2
+
+Implemented in this release:
+- In-game chat command /admin N grants delegated room administration to the connection currently holding controller N (one-based).
+- /unadmin N revokes delegated administration.
+- Multiple delegated administrators are supported simultaneously.
+- Delegated administrators can use controller swap and emulator control commands (including reset/F10).
+- Creator-only delegation/revocation; delegated admins cannot promote other players.
+- Authorization is enforced server-side and bound to unique connection session IDs.
+- Admin chat commands are consumed by the server and are not broadcast to the room.
+- Ambiguous controller ownership (same controller held by multiple connections) is rejected.
+
+Validation:
+- Linux x86_64 source build completed successfully with make -j2.
+- Compiler emitted pre-existing warnings about unused variables/array-address checks; no build errors.
+- Real-client end-to-end tests for /admin, /unadmin, creator disconnect, swap and reset remain required.
+- Windows/Cygwin compilation is not validated in this environment. Re-run ./configure && make -j2 in Cygwin.
+
+Administration is in-memory for the lifetime of a room. Delegated privileges do not persist after the room is destroyed or server restart.

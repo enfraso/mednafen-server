@@ -1,0 +1,8 @@
+Linux x86_64 build successful.
+TCP simultaneous IPv4 127.0.0.1 and IPv6 ::1: PASS
+IPv6 ban via encoded HTTP query: PASS
+Banned IPv6 connection closed: PASS
+IPv6 unban: PASS
+Windows Cygwin executable: NOT BUILT OR TESTED. Build from source using build-windows-cygwin.sh in Cygwin with compiler and autotools installed.
+Admin HTTP remains IPv4 loopback only. UPnP not included.
+Replace the placeholder admin token before use.

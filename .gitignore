@@ -1,0 +1,29 @@
+# Build
+*.o
+*.exe
+*.dll
+*.Po
+*.Plo
+.deps/
+.libs/
+autom4te.cache/
+
+# Arquivos gerados
+/Makefile
+/src/Makefile
+/include/config.h
+config.log
+config.status
+libtool
+stamp-h1
+
+# Executáveis
+/bin/
+/src/mednafen-server
+/src/mednafen-server-linux-x86_64
+
+# Dados locais
+serverlog
+serverlog2
+admin-bans.txt
+admin-audit.log
