@@ -1,3 +1,47 @@
+Mednafen Server Web Admin 0.6.4
+================================
+
+0.6.4:
+    - Adicionado mapeamento automático da porta TCP do servidor por UPnP IGD
+      (WANIPConnection/WANPPPConnection), opcional via configuração upnp.
+    - Solicitação de concessão permanente; nova tentativa a cada cinco minutos
+      após falha e revalidação a cada 30 minutos após sucesso.
+    - O servidor permanece operacional quando UPnP está indisponível.
+    - O encerramento não solicita a remoção do mapeamento.
+    - UPnP limitado a IPv4/TCP; acesso externo não é garantido.
+    - Compilação Linux e inicialização sem roteador UPnP reportadas como
+      bem-sucedidas. Mapeamento real e Windows não validados.
+
+0.6.3:
+    - Corrigido o laço de accept() para consultar os listeners IPv4 e IPv6
+      independentemente, permitindo conexões simultâneas na mesma porta.
+    - Tratamento independente de falhas de bind/listen por família de endereço.
+    - Normalização de endereços IP para banimento, desbanimento e desconexão;
+      tratamento de endereços IPv4 mapeados em IPv6.
+    - Decodificação de parâmetros de endereço IP na API administrativa.
+
+0.6.2:
+    - Administração delegada pelo criador da sala por meio dos comandos
+      /admin e /unadmin; suporte a múltiplos administradores delegados.
+    - Autorizações associadas à conexão e removidas quando ela termina.
+    - Administradores delegados podem executar reset e troca de controles.
+
+0.6.1:
+    - Transferência da propriedade administrativa de uma sala para outro
+      jogador conectado, pelo painel administrativo.
+    - Propriedade associada à sessão de conexão, independentemente do controle.
+
+Extensões Web Admin anteriores à 0.6.1 (sem numeração individual no histórico):
+    - Painel web local autenticado, listagem de salas e jogadores.
+    - Ações administrativas de kick, ban/unban, bloqueio de conexões e salas,
+      limite de jogadores, reset, troca de controles e encerramento de salas.
+    - Persistência de banimentos e registro de auditoria.
+    - Restrições de reset e troca de controles para jogadores não autorizados.
+
+------------------------------------------------------------
+Histórico original do Mednafen Server (preservado)
+------------------------------------------------------------
+
 0.5.2:
 	Added support for new netplay media set internal command added in Mednafen 0.9.37.
 
